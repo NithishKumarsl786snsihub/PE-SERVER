@@ -1,0 +1,41 @@
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.python-version
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Environment & secrets
+.env
+.env.local
+
+# Logs
+*.log
+
+# Byte-compiled
+*.pyc
+
+# Data & outputs
+datasets/
+uploaded_datasets/
+processed_datasets/
+reports/
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+.DS_Store
+
